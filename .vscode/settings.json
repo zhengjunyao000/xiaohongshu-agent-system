@@ -1,0 +1,10 @@
+{
+  "claude.projectContext": "CLAUDE.md",
+  "files.associations": {
+    "*.md": "markdown"
+  },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "CLAUDE.md": "agents/*, skills/*"
+  }
+}
